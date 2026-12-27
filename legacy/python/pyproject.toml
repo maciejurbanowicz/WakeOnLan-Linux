@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wakeonlan-linux"
+version = "0.1.0"
+description = "Small GTK4/libadwaita Wake-on-LAN tool with ICMP and TCP status probes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Maciej" }]
+# PyGObject is intentionally *not* listed here: on NixOS and most distros it
+# should come from the system package (python3-gi / python3Packages.pygobject3)
+# so that it can find the matching GObject Introspection typelibs. See README.
+
+[project.scripts]
+wakeonlan = "wakeonlan.ui:main"
+
+[tool.setuptools.packages.find]
+include = ["wakeonlan*"]

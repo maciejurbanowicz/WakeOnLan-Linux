@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Wake on LAN
+Comment=Send magic packets and monitor machine status
+# If installed via `pip install --user .`, the entry point script will be
+# on ~/.local/bin. Adjust this path if you install system-wide.
+Exec=wakeonlan
+Icon=network-wired-symbolic
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true
