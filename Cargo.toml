@@ -1,0 +1,19 @@
+[package]
+name = "wakeonlan-linux"
+version = "1.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Small GTK 4 app to send Wake-on-LAN magic packets and show machine status"
+license = "MIT"
+
+[dependencies]
+# gtk4 and libadwaita must be upgraded together: both have to use the same glib.
+adw = { package = "libadwaita", version = "0.9", features = ["v1_6"] }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

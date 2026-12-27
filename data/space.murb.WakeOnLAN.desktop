@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Wake on LAN
+Comment=Send magic packets and monitor machine status
+Exec=wakeonlan-linux
+Icon=space.murb.WakeOnLAN
+Terminal=false
+Categories=Network;GTK;
+Keywords=WOL;magic packet;ping;
+StartupNotify=true
